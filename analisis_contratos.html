@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Análisis de Contratos Laborales AI - Grupo Éxito</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#FFD700",
+                        "success": "#22c55e",
+                        "warning": "#facc15",
+                        "danger": "#ef4444",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .contract-highlight {
+            background-color: rgba(255, 215, 0, 0.35);
+            border-bottom: 2px solid #FFD700;
+        }
+        :root {
+            --brand-yellow: #FFD700;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased h-screen overflow-hidden">
+<div class="flex h-full w-full">
+<aside class="w-64 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark flex flex-col shrink-0">
+<div class="p-6">
+<div class="flex items-center gap-3">
+<div class="bg-primary rounded-lg p-2 text-slate-900">
+<span class="material-symbols-outlined block">auto_awesome</span>
+</div>
+<div class="flex flex-col">
+<h1 class="text-base font-bold leading-tight">Grupo Éxito</h1>
+<p class="text-xs text-slate-500 font-medium">Portal AI RRHH</p>
+</div>
+</div>
+</div>
+<nav class="flex-1 px-4 space-y-2">
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">dashboard</span>
+<span class="text-sm font-semibold">Dashboard</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">receipt_long</span>
+<span class="text-sm font-semibold">Nómina</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">featured_seasonal_and_gifts</span>
+<span class="text-sm font-semibold">Beneficios</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 bg-primary text-slate-900 rounded-lg" href="#">
+<span class="material-symbols-outlined text-xl">description</span>
+<span class="text-sm font-bold">Contratos</span>
+</a>
+</nav>
+<div class="p-4 border-t border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-3 px-2">
+<div class="size-10 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+<img alt="User profile avatar photo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOathws0olRCaJwOQtfDSlTxKFYkrAyKfYsiEYw--6WOapZg7llMfm7xt4D2uGroZvOcqv7ywTqAccOv120vr_C-5LFWq1ihvApwKKSaAPSz_pgi7KwO-zZTYVDj-OQx26t8G1o6U5983lPdd03eWYbWmuC1mpWWxOgq3VQFJmeRo6XQ4p1HbSNL24dnLn0NeGra1UgNbQmPXhJXruTxYFwzb4yRV4xjojmpGv9fZFFbRuSXeIHzDLL4KjmcIa94W8V-m673qH_Z5L"/>
+</div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-sm font-bold truncate">Ana Martínez</p>
+<p class="text-xs text-slate-500 truncate">Analista Senior RRHH</p>
+</div>
+</div>
+</div>
+</aside>
+<main class="flex-1 flex flex-col min-w-0 bg-slate-50 dark:bg-background-dark/50">
+<header class="h-16 border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark flex items-center justify-between px-8 shrink-0">
+<div class="flex items-center gap-4">
+<span class="text-slate-400 text-sm">Contratos</span>
+<span class="material-symbols-outlined text-slate-400 text-sm">chevron_right</span>
+<h2 class="text-sm font-bold">Vista Previa y Análisis AI</h2>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
+<input class="pl-10 pr-4 py-2 bg-slate-100 dark:bg-slate-800 border-none rounded-lg text-sm w-64 focus:ring-2 focus:ring-primary/50" placeholder="Buscar en documentos..." type="text"/>
+</div>
+<button class="flex items-center justify-center p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="flex items-center justify-center p-2 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<div class="flex-1 flex overflow-hidden">
+<div class="flex-1 overflow-y-auto p-8 flex flex-col">
+<div class="mb-6 flex items-center justify-between">
+<div>
+<h3 class="text-2xl font-black tracking-tight text-slate-800 dark:text-slate-100">Contrato_Laboral_Juan_Perez.pdf</h3>
+<p class="text-sm text-slate-500">Subido el 24 de Mayo, 2024 • 1.2 MB</p>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-lg">zoom_in</span>
+</button>
+<button class="flex items-center gap-2 px-4 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-sm font-bold shadow-sm">
+<span class="material-symbols-outlined text-lg">print</span>
+</button>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 shadow-xl rounded-xl p-12 mx-auto w-full max-w-3xl min-h-[1000px] border border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-300">
+<div class="text-center mb-12">
+<h4 class="font-bold text-lg uppercase underline">Contrato Individual de Trabajo</h4>
+</div>
+<div class="space-y-6 text-sm leading-relaxed">
+<p>Entre los suscritos a saber, <span class="contract-highlight">GRUPO ÉXITO S.A.</span> con NIT 890.900.608-9, quien en adelante se denominará EL EMPLEADOR, y <span class="contract-highlight font-bold">JUAN PÉREZ</span>, identificado como aparece al pie de su firma, quien se denominará EL TRABAJADOR...</p>
+<p><span class="font-bold italic uppercase">CLÁUSULA PRIMERA: OBJETO.</span> EL EMPLEADOR contrata los servicios personales del TRABAJADOR para desempeñar el cargo de Analista de Logística en la ciudad de Medellín.</p>
+<p><span class="font-bold italic uppercase">CLÁUSULA SEGUNDA: DURACIÓN.</span> El presente contrato se celebra por un <span class="contract-highlight font-bold">Término Indefinido</span> y empezará a regir a partir del día 1 de Junio de 2024.</p>
+<p><span class="font-bold italic uppercase">CLÁUSULA TERCERA: REMUNERACIÓN.</span> EL EMPLEADOR pagará al TRABAJADOR por la prestación de sus servicios un salario mensual de <span class="contract-highlight">$4.500.000 COP</span>, pagaderos por mensualidades vencidas.</p>
+<p><span class="font-bold italic uppercase">CLÁUSULA OCTAVA: EXCLUSIVIDAD.</span> El trabajador se obliga a prestar sus servicios <span class="contract-highlight italic">única y exclusivamente al empleador</span>, comprometiéndose a no laborar en actividades similares para terceros durante la vigencia de este contrato...</p>
+<p><span class="font-bold italic uppercase">CLÁUSULA NOVENA: PREAVISO.</span> En caso de renuncia, el TRABAJADOR deberá informar con una antelación no inferior a <span class="contract-highlight font-bold">treinta (30) días calendario</span>.</p>
+<p>Para constancia se firma en dos ejemplares del mismo tenor...</p>
+<div class="pt-20 grid grid-cols-2 gap-20">
+<div class="border-t border-slate-400 pt-2">
+<p class="font-bold">EL EMPLEADOR</p>
+<p class="text-xs">Representante Legal Grupo Éxito</p>
+</div>
+<div class="border-t border-slate-400 pt-2">
+<p class="font-bold">EL TRABAJADOR</p>
+<p class="text-xs">C.C. 1.020.345.678</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="w-[450px] border-l border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark flex flex-col shrink-0">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-slate-800 dark:text-primary">analytics</span>
+<h4 class="text-lg font-bold">Análisis del Agente IA</h4>
+</div>
+<div class="inline-flex items-center px-4 py-1.5 bg-primary text-slate-900 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
+                        Tipo: Término Indefinido
+                    </div>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-8">
+<section>
+<h5 class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">Resumen de Derechos y Obligaciones</h5>
+<ul class="space-y-3">
+<li class="flex gap-3 text-sm">
+<span class="material-symbols-outlined text-success text-xl shrink-0">check_circle</span>
+<span>Salario base de <span class="font-bold">$4.500.000 COP</span> con todas las prestaciones de ley.</span>
+</li>
+<li class="flex gap-3 text-sm">
+<span class="material-symbols-outlined text-success text-xl shrink-0">check_circle</span>
+<span>Jornada laboral estándar según normativa vigente (42 horas semanales).</span>
+</li>
+<li class="flex gap-3 text-sm">
+<span class="material-symbols-outlined text-success text-xl shrink-0">check_circle</span>
+<span>Periodo de prueba identificado: 2 meses (presunto por ley).</span>
+</li>
+<li class="flex gap-3 text-sm">
+<span class="material-symbols-outlined text-success text-xl shrink-0">check_circle</span>
+<span>Bonificación anual por desempeño incluida en anexo.</span>
+</li>
+</ul>
+</section>
+<section>
+<h5 class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">Cláusulas Sensibles</h5>
+<div class="space-y-4">
+<div class="p-4 bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-amber-600 text-lg">warning</span>
+<p class="text-sm font-bold text-amber-800 dark:text-amber-400">Pacto de Exclusividad</p>
+</div>
+<p class="text-xs text-amber-700 dark:text-amber-500">Se restringe el ejercicio profesional en actividades similares. Verificar si requiere compensación económica adicional bajo Ley 2466.</p>
+</div>
+<div class="p-4 bg-amber-50 dark:bg-amber-900/20 border-l-4 border-amber-400 rounded-lg">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-amber-600 text-lg">event_busy</span>
+<p class="text-sm font-bold text-amber-800 dark:text-amber-400">Preaviso de 30 días</p>
+</div>
+<p class="text-xs text-amber-700 dark:text-amber-500">Cláusula estándar pero restrictiva para cargos operativos. Confirmar política interna de retención.</p>
+</div>
+</div>
+</section>
+</div>
+<div class="p-6 bg-slate-50 dark:bg-slate-900/50 border-t border-slate-200 dark:border-slate-800 space-y-4">
+<div class="flex gap-3">
+<button class="flex-1 flex items-center justify-center gap-2 bg-primary hover:brightness-95 text-slate-900 font-bold py-3 rounded-xl transition-all shadow-md">
+<span class="material-symbols-outlined text-xl">download</span>
+<span class="text-sm">Descargar Resumen</span>
+</button>
+<button class="flex items-center justify-center px-4 py-3 bg-danger text-white hover:bg-danger/90 rounded-xl font-bold transition-all shadow-md">
+<span class="material-symbols-outlined">feedback</span>
+<span class="ml-2 text-sm">Escalar a RRHH</span>
+</button>
+</div>
+<p class="text-[10px] text-slate-400 leading-relaxed text-center italic">
+                        Aviso Legal: Este análisis es orientativo basado en la Ley 2466 de 2025. Los resultados son generados por inteligencia artificial. Para casos complejos, consulte con un experto legal de la compañía.
+                    </p>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Escalamiento a RRHH - Grupo Éxito</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @layer base {
+            :root {
+                --brand-red: #E11D1D;
+                --brand-yellow: #FFD700;
+                --brand-yellow-light: #FFF9E0;
+                --brand-dark: #1A1A1A;
+            }
+        }
+        @layer utilities {
+            .bg-brand-red { background-color: var(--brand-red); }
+            .text-brand-red { color: var(--brand-red); }
+            .bg-brand-yellow { background-color: var(--brand-yellow); }
+            .text-brand-yellow { color: var(--brand-yellow); }
+            .border-brand-red { border-color: var(--brand-red); }
+            .border-brand-yellow { border-color: var(--brand-yellow); }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#E11D1D",
+                        "brand-yellow": "#FFD700",
+                        "background-light": "#fdfdfd",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between whitespace-nowrap border-b-4 border-b-brand-yellow bg-white dark:bg-zinc-900 px-10 py-3 sticky top-0 z-50 shadow-sm">
+<div class="flex items-center gap-4">
+<div class="size-8 text-brand-red">
+<svg fill="currentColor" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-slate-900 dark:text-white text-lg font-black leading-tight tracking-tight uppercase">Grupo Éxito</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-brand-red transition-colors" href="#">Mi Perfil</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-brand-red transition-colors" href="#">Mis Solicitudes</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-brand-red transition-colors" href="#">Manual de Empleado</a>
+</nav>
+<div class="flex gap-3">
+<button class="flex items-center justify-center rounded-lg h-10 w-10 bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-slate-200 hover:bg-brand-yellow transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 border-2 border-brand-yellow shadow-sm" data-alt="User profile avatar" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwaD7xqlh8bqqiR5LL62n25N1WDXbsNRVduLSIXul9TEZr8n-owRHafATf9MdAitiK_PgZuyWGE6qQS9j3LRLTDN9u4p5hsuVKUvzBF4igMcilYmJqK_vnHOIBs7KhkY8LaEnJd8R7A0vWI4BazUOeJo_of3HJtgHmAcP4YrorEgJY-MGclG2e9kVITdF1TDPJXJvv6P3-jiRKFnHgx7qYi4HkfPA0hGJ5d9gXkp8Y8WYa3Fg5CbCBHzjGPF01T_o2tgqPwR5Ke9rM');"></div>
+</div>
+</div>
+</header>
+<main class="flex-1 px-4 md:px-20 lg:px-40 py-10">
+<div class="max-w-6xl mx-auto">
+<div class="mb-10">
+<div class="flex flex-wrap items-center gap-2 text-brand-red font-bold text-xs uppercase tracking-wider mb-4">
+<span class="material-symbols-outlined text-base">smart_toy</span>
+<span>Agente IA</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+<span class="text-slate-400">Escalamiento a RRHH</span>
+</div>
+<h1 class="text-4xl font-black text-slate-900 dark:text-white leading-tight tracking-tighter mb-3">Escalar mi consulta a RRHH</h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl border-l-4 border-brand-red pl-4">
+                    Si la IA no ha resuelto tu duda, un experto de nuestro equipo revisará tu caso personalmente.
+                </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<div class="lg:col-span-2 space-y-6">
+<div class="bg-white dark:bg-zinc-900 rounded-xl p-8 shadow-md border border-slate-200 dark:border-slate-800">
+<form class="space-y-6">
+<div>
+<label class="block text-slate-900 dark:text-white text-base font-bold mb-2">Motivo de la consulta</label>
+<select class="w-full rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-zinc-800 text-slate-900 dark:text-white focus:border-brand-red focus:ring-brand-red h-12 transition-all font-medium">
+<option value="">Selecciona una opción</option>
+<option value="liquidacion">Error en liquidación de nómina</option>
+<option value="contractual">Duda contractual específica</option>
+<option value="beneficios">Consulta sobre beneficios extralegales</option>
+<option value="vacaciones">Inconsistencia en días de vacaciones</option>
+<option value="otros">Otros motivos</option>
+</select>
+</div>
+<div>
+<label class="block text-slate-900 dark:text-white text-base font-bold mb-2">Detalles adicionales</label>
+<textarea class="w-full rounded-lg border-slate-300 dark:border-slate-700 bg-white dark:bg-zinc-800 text-slate-900 dark:text-white focus:border-brand-red focus:ring-brand-red min-h-[160px] p-4 transition-all" placeholder="Describe tu situación detalladamente..."></textarea>
+</div>
+<div>
+<div class="flex items-center justify-between mb-3">
+<label class="text-slate-900 dark:text-white text-base font-bold">Adjuntar soportes relacionados</label>
+<button class="text-brand-red text-sm font-black flex items-center gap-1 hover:underline uppercase" type="button">
+<span class="material-symbols-outlined text-sm">add_circle</span>
+                                        Añadir nuevo
+                                    </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<div class="flex items-center gap-3 p-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-zinc-800/50 hover:border-brand-yellow transition-colors">
+<div class="bg-brand-red/10 text-brand-red p-2 rounded">
+<span class="material-symbols-outlined">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold text-slate-900 dark:text-white truncate">Volante_Nomina_Oct2023.pdf</p>
+<p class="text-xs text-slate-500 font-medium">Analizado por IA</p>
+</div>
+<button class="text-slate-400 hover:text-brand-red" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-zinc-800/50 hover:border-brand-yellow transition-colors">
+<div class="bg-brand-red/10 text-brand-red p-2 rounded">
+<span class="material-symbols-outlined">image</span>
+</div>
+<div class="flex-1 min-w-0">
+<p class="text-sm font-bold text-slate-900 dark:text-white truncate">Captura_pantalla_error.png</p>
+<p class="text-xs text-slate-500 font-medium">Analizado por IA</p>
+</div>
+<button class="text-slate-400 hover:text-brand-red" type="button">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+</div>
+</div>
+</form>
+</div>
+<div class="flex items-center gap-4 p-5 rounded-lg bg-brand-yellow border-2 border-brand-yellow shadow-sm dark:text-slate-900">
+<div class="bg-white/30 p-2 rounded-full">
+<span class="material-symbols-outlined text-brand-red font-black">schedule</span>
+</div>
+<div>
+<p class="text-sm font-black text-brand-red uppercase tracking-tight">Respuesta estimada en menos de 24 horas hábiles.</p>
+<p class="text-xs text-slate-800 font-semibold">Recibirás una notificación en tu correo corporativo y en 'Mis Solicitudes'.</p>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 pt-4">
+<button class="flex-1 bg-brand-red hover:bg-red-700 text-white font-black h-14 rounded-lg px-8 transition-all flex items-center justify-center gap-2 shadow-lg shadow-brand-red/30 uppercase tracking-wider">
+<span>Enviar Caso a RRHH</span>
+<span class="material-symbols-outlined">send</span>
+</button>
+<button class="bg-white dark:bg-zinc-800 hover:bg-slate-50 dark:hover:bg-zinc-700 text-slate-700 dark:text-white border-2 border-slate-200 dark:border-slate-700 font-black h-14 rounded-lg px-8 transition-all uppercase tracking-wider">
+                            Volver al chat
+                        </button>
+</div>
+</div>
+<div class="space-y-6">
+<div class="bg-slate-50 dark:bg-zinc-800/30 rounded-xl p-6 border-t-4 border-brand-yellow shadow-sm border-x border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-brand-red">history</span>
+<h3 class="text-slate-900 dark:text-white font-black uppercase text-xs tracking-widest">Resumen del Chat</h3>
+</div>
+<div class="space-y-5">
+<div>
+<p class="text-xs font-black text-brand-red uppercase mb-2">Intención detectada</p>
+<p class="text-sm text-slate-700 dark:text-slate-300 bg-white dark:bg-zinc-900 p-4 rounded-lg border border-slate-100 dark:border-zinc-700 font-medium leading-relaxed">
+                                    Reclamación de haberes no pagados en el periodo de Octubre.
+                                </p>
+</div>
+<div>
+<p class="text-xs font-black text-brand-red uppercase mb-2">Última respuesta de IA</p>
+<div class="text-sm text-slate-700 dark:text-slate-300 bg-white dark:bg-zinc-900 p-4 rounded-lg border border-slate-100 dark:border-zinc-700 italic leading-relaxed">
+                                    "He verificado tu liquidación y parece haber una discrepancia entre las horas reportadas y las pagadas. ¿Deseas que un asesor lo revise?"
+                                </div>
+</div>
+<div class="pt-4 border-t border-slate-200 dark:border-zinc-700">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-brand-yellow mt-0.5 font-black">info</span>
+<p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed font-medium">
+                                        Toda la conversación anterior será adjuntada automáticamente a este caso para mayor contexto.
+                                    </p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-zinc-800 rounded-xl p-6 border-2 border-brand-yellow shadow-sm relative overflow-hidden">
+<div class="absolute top-0 right-0 w-16 h-16 bg-brand-yellow/20 rounded-bl-full"></div>
+<h4 class="text-brand-red font-black text-sm mb-3 uppercase tracking-wider">¿Necesitas ayuda inmediata?</h4>
+<p class="text-xs text-slate-600 dark:text-slate-300 mb-5 leading-relaxed font-medium">
+                            Si tu caso es una emergencia o riesgo laboral, contacta directamente a la línea de atención al empleado.
+                        </p>
+<a class="flex items-center justify-center gap-2 bg-brand-yellow text-slate-900 font-black text-sm py-3 rounded-lg hover:bg-yellow-400 transition-colors" href="#">
+<span class="material-symbols-outlined text-base">call</span>
+                            Marcar Ext. 4500
+                        </a>
+</div>
+</div>
+</div>
+<footer class="mt-20 py-10 border-t border-slate-200 dark:border-slate-800 text-center">
+<div class="flex justify-center gap-4 mb-4">
+<div class="w-8 h-1 bg-brand-red"></div>
+<div class="w-8 h-1 bg-brand-yellow"></div>
+<div class="w-8 h-1 bg-brand-red"></div>
+</div>
+<p class="text-slate-500 text-xs font-bold uppercase tracking-widest">© 2024 Grupo Éxito - Sistema de Gestión Humana</p>
+<p class="text-slate-400 text-[10px] mt-1">Todos los derechos reservados.</p>
+</footer>
+</div>
+</main>
+</div>
+
+</body></html>

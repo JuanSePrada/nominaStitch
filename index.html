@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Análisis de Nómina - Grupo Éxito</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#e30613",
+                        "exito-yellow": "#FFD700",
+                        "exito-red": "#e30613",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            body { font-family: 'Inter', sans-serif; }
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+        .tooltip-container:hover .tooltip-text {
+            visibility: visible;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-200">
+<div class="flex h-screen overflow-hidden">
+<aside class="w-20 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col items-center py-6 shrink-0 z-20">
+<div class="w-12 h-12 bg-exito-yellow rounded-xl flex items-center justify-center shadow-sm mb-10">
+<span class="text-exito-red font-black text-2xl">é</span>
+</div>
+<nav class="flex flex-col gap-6 flex-1">
+<a class="p-3 rounded-xl text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all group relative" href="#" title="Dashboard">
+<span class="material-symbols-outlined text-[28px]">grid_view</span>
+</a>
+<a class="p-3 rounded-xl bg-exito-red/10 text-exito-red border border-exito-red/20 transition-all group relative" href="#" title="Mi Nómina">
+<span class="material-symbols-outlined text-[28px]">receipt_long</span>
+</a>
+<a class="p-3 rounded-xl text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all group relative" href="#" title="Contratos">
+<span class="material-symbols-outlined text-[28px]">description</span>
+</a>
+<a class="p-3 rounded-xl text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all group relative" href="#" title="Seguridad Social">
+<span class="material-symbols-outlined text-[28px]">account_balance_wallet</span>
+</a>
+</nav>
+<div class="mt-auto flex flex-col gap-6">
+<button class="p-3 rounded-xl text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<span class="material-symbols-outlined text-[28px]">settings</span>
+</button>
+<div class="w-10 h-10 rounded-full border-2 border-exito-yellow overflow-hidden">
+<img alt="Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOEeCKmXqbgRr12k_Pt5h9B-9nNfyZUmiPyrqSfUn28E6mPQ4hQ0u_TkZGrVtaZVJwQSj3VbkDWBGAIcgm3jvUZXax77-KHzIKikiIGc8I6kthTrSs9f9TRS0jRX8Es0nridbDDTSE-5uh0Obu4YCrhgK0OFjyQm84YWSGmwQYsZlcTv7lUbSU2AfpEsGz35cWihGkOI0h-0HIprl8r4LzR-wqpLqF8uNsUstZuSheV2osGmGo3Fk85apqC2yxM59Jjp8QwxBW4OEX"/>
+</div>
+</div>
+</aside>
+<main class="flex-1 overflow-y-auto custom-scrollbar bg-slate-50 dark:bg-slate-950 p-8">
+<div class="max-w-4xl mx-auto space-y-8">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="text-2xl font-bold text-slate-800 dark:text-white">Análisis Detallado de Nómina</h2>
+<p class="text-slate-500 text-sm">Periodo: 16 Oct - 31 Oct, 2023 • Quincena 2</p>
+</div>
+<div class="flex items-center gap-2 px-3 py-1.5 bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 rounded-full text-xs font-semibold">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+                    Auditado bajo Ley 2466 de 2025
+                </div>
+</div>
+<div class="grid grid-cols-3 gap-6">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Total Devengado</p>
+<p class="text-2xl font-bold text-slate-900 dark:text-white">$3.450.000</p>
+<div class="mt-2 text-[10px] text-green-600 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">trending_up</span> +5.2% vs periodo anterior
+                    </div>
+</div>
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-2">Total Deducciones</p>
+<p class="text-2xl font-bold text-slate-900 dark:text-white">$412.300</p>
+<div class="mt-2 text-[10px] text-slate-400">Salud, Pensión y Fondo</div>
+</div>
+<div class="bg-exito-red p-6 rounded-2xl shadow-lg shadow-exito-red/20 text-white">
+<p class="text-xs font-bold text-white/70 uppercase tracking-wider mb-2">Neto a Pagar</p>
+<p class="text-3xl font-black">$3.037.700</p>
+<div class="mt-2 text-[10px] text-white/80">Depositado en cuenta Nómina</div>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 overflow-hidden">
+<div class="px-6 py-4 border-b border-slate-50 dark:border-slate-800 flex items-center justify-between">
+<h3 class="font-bold text-slate-800 dark:text-white">Desglose de Conceptos</h3>
+<span class="text-xs text-slate-400">Todos los valores en COP</span>
+</div>
+<table class="w-full text-left">
+<thead class="bg-slate-50 dark:bg-slate-800/50 text-slate-500 uppercase text-[10px] font-bold tracking-widest">
+<tr>
+<th class="px-6 py-4">Concepto de Nómina</th>
+<th class="px-6 py-4">Cantidad / Base</th>
+<th class="px-6 py-4 text-right">Valor</th>
+<th class="px-6 py-4 w-16"></th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-50 dark:divide-slate-800">
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-slate-800 dark:text-slate-200 text-sm">Sueldo Básico</div>
+<div class="text-[10px] text-slate-400 uppercase">Salario Contractual</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">15 Días</td>
+<td class="px-6 py-4 text-right font-bold text-slate-800 dark:text-slate-200 text-sm">$2.800.000</td>
+<td class="px-6 py-4 text-center">
+<div class="relative tooltip-container flex justify-center">
+<span class="material-symbols-outlined text-slate-300 hover:text-exito-red cursor-help text-lg">info</span>
+<div class="tooltip-text invisible opacity-0 absolute bottom-full mb-2 w-64 p-3 bg-slate-800 text-white text-[11px] rounded-lg shadow-xl z-50 transition-all">
+<p class="font-bold border-b border-white/10 pb-1 mb-1">Cálculo Base</p>
+                                        Sueldo mensual / 30 días * días laborados (15). Basado en contrato a término indefinido.
+                                    </div>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-slate-800 dark:text-slate-200 text-sm">Horas Extras Diurnas (1.25x)</div>
+<div class="text-[10px] text-slate-400 uppercase">Recargo legal</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">8 Horas</td>
+<td class="px-6 py-4 text-right font-bold text-green-600 text-sm">+$145.833</td>
+<td class="px-6 py-4 text-center">
+<div class="relative tooltip-container flex justify-center">
+<span class="material-symbols-outlined text-slate-300 hover:text-exito-red cursor-help text-lg">info</span>
+<div class="tooltip-text invisible opacity-0 absolute bottom-full mb-2 w-64 p-3 bg-slate-800 text-white text-[11px] rounded-lg shadow-xl z-50 transition-all">
+<p class="font-bold border-b border-white/10 pb-1 mb-1">Ley 2466 (2025)</p>
+                                        Valor Hora * 1.25. El cálculo utiliza la nueva base horaria de 42 horas semanales vigente desde 2025.
+                                    </div>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-slate-800 dark:text-slate-200 text-sm">Recargo Nocturno (0.35x)</div>
+<div class="text-[10px] text-slate-400 uppercase">Jornada 21:00 - 06:00</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">12 Horas</td>
+<td class="px-6 py-4 text-right font-bold text-green-600 text-sm">+$58.333</td>
+<td class="px-6 py-4 text-center">
+<div class="relative tooltip-container flex justify-center">
+<span class="material-symbols-outlined text-slate-300 hover:text-exito-red cursor-help text-lg">info</span>
+<div class="tooltip-text invisible opacity-0 absolute bottom-full mb-2 w-64 p-3 bg-slate-800 text-white text-[11px] rounded-lg shadow-xl z-50 transition-all">
+<p class="font-bold border-b border-white/10 pb-1 mb-1">Análisis de Turno</p>
+                                        Recargo del 35% sobre valor hora ordinaria por laborar entre las 21:00 y las 06:00 según reporte biométrico.
+                                    </div>
+</div>
+</td>
+</tr>
+<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition-colors">
+<td class="px-6 py-4">
+<div class="font-semibold text-slate-800 dark:text-slate-200 text-sm">Deducción Salud/Pensión</div>
+<div class="text-[10px] text-slate-400 uppercase">Aportes de Ley (4%+4%)</div>
+</td>
+<td class="px-6 py-4 text-sm text-slate-600 dark:text-slate-400">8% Total</td>
+<td class="px-6 py-4 text-right font-bold text-exito-red text-sm">-$240.333</td>
+<td class="px-6 py-4 text-center">
+<div class="relative tooltip-container flex justify-center">
+<span class="material-symbols-outlined text-slate-300 hover:text-exito-red cursor-help text-lg">info</span>
+<div class="tooltip-text invisible opacity-0 absolute bottom-full mb-2 w-64 p-3 bg-slate-800 text-white text-[11px] rounded-lg shadow-xl z-50 transition-all">
+<p class="font-bold border-b border-white/10 pb-1 mb-1">Deducción Legal</p>
+                                        4% Salud + 4% Pensión sobre la base de devengados (excluyendo subsidio de transporte si aplica).
+                                    </div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="flex items-center justify-between pt-4">
+<div class="flex gap-3">
+<button class="flex items-center gap-2 px-5 py-2.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-700 dark:text-slate-300 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<span class="material-symbols-outlined text-xl">history</span>
+                        Comparar con reporte de horas
+                    </button>
+<button class="flex items-center gap-2 px-5 py-2.5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-700 dark:text-slate-300 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-all">
+<span class="material-symbols-outlined text-xl">picture_as_pdf</span>
+                        Descargar PDF certificado
+                    </button>
+</div>
+<button class="flex items-center gap-2 px-6 py-3 bg-exito-red text-white rounded-xl text-sm font-bold shadow-lg shadow-exito-red/30 hover:brightness-110 active:scale-95 transition-all">
+<span class="material-symbols-outlined">support_agent</span>
+                    Escalar a RRHH
+                </button>
+</div>
+</div>
+</main>
+<aside class="w-96 bg-white dark:bg-slate-900 border-l border-slate-200 dark:border-slate-800 flex flex-col shrink-0">
+<div class="p-6 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/30">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-exito-yellow rounded-full flex items-center justify-center shadow-sm">
+<span class="text-exito-red font-bold">é</span>
+</div>
+<div>
+<h3 class="font-bold text-slate-800 dark:text-white">Asistente de Nómina</h3>
+<div class="flex items-center gap-1.5 text-[10px] text-green-600 font-bold uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Online
+                    </div>
+</div>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-6 custom-scrollbar">
+<div class="flex flex-col gap-2">
+<div class="self-start bg-slate-100 dark:bg-slate-800 p-4 rounded-2xl rounded-tl-none text-sm text-slate-700 dark:text-slate-300 max-w-[85%] leading-relaxed shadow-sm">
+                    ¡Hola Juan! Estoy analizando tu desprendible. Veo una diferencia de 2 horas extras en comparación al mes pasado. ¿Quieres que revise el porqué?
+                </div>
+<span class="text-[9px] text-slate-400 ml-1">IA • 10:24 AM</span>
+</div>
+<div class="flex flex-col gap-2 items-end">
+<div class="self-end bg-exito-yellow text-slate-900 p-4 rounded-2xl rounded-tr-none text-sm max-w-[85%] leading-relaxed shadow-sm font-medium">
+                    Sí, por favor. También revisa si se aplicó el cambio de la Ley 2466 correctamente.
+                </div>
+<span class="text-[9px] text-slate-400 mr-1">Tú • 10:25 AM</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="self-start bg-slate-100 dark:bg-slate-800 p-4 rounded-2xl rounded-tl-none text-sm text-slate-700 dark:text-slate-300 max-w-[85%] leading-relaxed shadow-sm">
+                    Confirmado. He verificado que tu base horaria ahora es de 42h/semana. Esto incrementó el valor de tu hora ordinaria en un 4.7% respecto a 2024.
+                </div>
+<div class="flex gap-2 mt-1">
+<button class="px-3 py-1 bg-white dark:bg-slate-700 border border-exito-red/20 dark:border-slate-600 rounded-full text-[10px] font-bold text-exito-red hover:bg-exito-red/5 transition-colors">
+                        Ver cálculo detallado
+                    </button>
+</div>
+<span class="text-[9px] text-slate-400 ml-1">IA • 10:26 AM</span>
+</div>
+</div>
+<div class="p-4 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900">
+<div class="relative">
+<textarea class="w-full bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl px-4 py-3 pr-20 text-sm focus:ring-2 focus:ring-exito-yellow/30 focus:border-exito-yellow outline-none resize-none placeholder:text-slate-400" placeholder="Pregunta sobre tu nómina..." rows="2"></textarea>
+<div class="absolute right-2 bottom-3 flex items-center gap-1">
+<button class="p-1.5 text-slate-400 hover:text-exito-red transition-colors" title="Adjuntar PDF">
+<span class="material-symbols-outlined text-xl">attach_file</span>
+</button>
+<button class="p-1.5 text-slate-400 hover:text-exito-red transition-colors" title="Captura de pantalla">
+<span class="material-symbols-outlined text-xl">screenshot</span>
+</button>
+<button class="ml-1 bg-exito-yellow text-exito-red p-2 rounded-lg flex items-center justify-center shadow-md hover:brightness-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-lg font-bold">send</span>
+</button>
+</div>
+</div>
+<p class="mt-3 text-[9px] text-center text-slate-400 uppercase tracking-tighter">
+                Basado en legislación colombiana vigente (Ley 2466 de 2025)
+            </p>
+</div>
+</aside>
+</div>
+
+</body></html>

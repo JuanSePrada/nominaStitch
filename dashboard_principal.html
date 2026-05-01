@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dashboard Principal - Grupo Éxito AI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#E30613",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#001B3D",
+                        "exito-red": "#E30613",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav {
+            background-color: #ffff00;
+            color: #1d1d0c;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-[#1d1d0c] dark:text-white antialiased">
+<div class="flex h-screen overflow-hidden">
+<!-- Sidebar Navigation -->
+<aside class="w-72 bg-white dark:bg-[#002D62] border-r border-gray-200 dark:border-gray-800 flex flex-col">
+<div class="p-6 flex items-center gap-3">
+<div class="h-10 w-10 bg-exito-red rounded-lg flex items-center justify-center text-white font-black text-xl overflow-hidden">
+<span class="bg-primary text-exito-red w-full h-full flex items-center justify-center">E</span>
+</div>
+<div>
+<h1 class="text-lg font-bold leading-none tracking-tight">Grupo Éxito</h1>
+<p class="text-xs text-gray-500 dark:text-gray-400 uppercase tracking-widest font-semibold">Asistente AI</p>
+</div>
+</div>
+<nav class="flex-1 px-4 py-4 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg active-nav transition-colors" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="text-sm font-semibold">Inicio</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined">payments</span>
+<span class="text-sm font-semibold">Mi Nómina</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined">featured_seasonal_and_gifts</span>
+<span class="text-sm font-semibold">Prestaciones</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined">description</span>
+<span class="text-sm font-semibold">Contratos</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="text-sm font-semibold">Seguridad Social</span>
+</a>
+</nav>
+<div class="p-4 border-t border-gray-200 dark:border-gray-800 space-y-1">
+<a class="flex items-center gap-3 px-3 py-2 text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white" href="#">
+<span class="material-symbols-outlined text-[20px]">settings</span>
+<span class="text-sm font-medium">Ajustes</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-2 text-exito-red" href="#">
+<span class="material-symbols-outlined text-[20px]">logout</span>
+<span class="text-sm font-medium">Cerrar Sesión</span>
+</a>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto relative bg-[#f8f8f5] dark:bg-background-dark">
+<!-- Top Header -->
+<header class="h-16 flex items-center justify-between px-8 bg-transparent">
+<div></div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-gray-500 hover:bg-gray-200 rounded-full transition-colors relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2 right-2 h-2 w-2 bg-exito-red rounded-full border border-white"></span>
+</button>
+<div class="flex items-center gap-3 bg-white dark:bg-white/10 px-3 py-1.5 rounded-full border border-gray-200 dark:border-gray-700">
+<div class="h-8 w-8 rounded-full bg-primary flex items-center justify-center text-sm font-bold text-black border border-gray-200" data-alt="Avatar circular del empleado Juan">
+                            JA
+                        </div>
+<span class="text-sm font-semibold pr-1">Juan Arango</span>
+</div>
+</div>
+</header>
+<!-- Dashboard Content -->
+<div class="max-w-6xl mx-auto px-8 pb-12">
+<!-- Welcome Message -->
+<div class="mb-8">
+<h2 class="text-3xl font-black text-[#1d1d0c] dark:text-white tracking-tight">¡Bienvenido de nuevo, Juan!</h2>
+<p class="text-gray-500 dark:text-gray-400 mt-1 font-medium">Lunes, 24 de mayo de 2024 • Grupo Éxito Administrativo</p>
+</div>
+<!-- Summary Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+<!-- Card 1: Último Pago -->
+<div class="bg-white dark:bg-[#002D62] p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col justify-between h-48">
+<div>
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary bg-[#001B3D] p-2 rounded-lg">payments</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-green-600 bg-green-50 dark:bg-green-900/30 px-2 py-1 rounded">Pagado</span>
+</div>
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Último Pago</h3>
+<p class="text-2xl font-black mt-1">$2.450.000</p>
+</div>
+<button class="w-full mt-4 py-2 bg-gray-100 dark:bg-white/10 hover:bg-primary hover:text-black dark:hover:bg-primary text-xs font-bold rounded-lg transition-all flex items-center justify-center gap-2">
+                            Ver detalle <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<!-- Card 2: Prestaciones -->
+<div class="bg-white dark:bg-[#002D62] p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-48">
+<div class="mb-4">
+<span class="material-symbols-outlined text-primary bg-[#001B3D] p-2 rounded-lg">trending_up</span>
+</div>
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3">Prestaciones</h3>
+<div class="space-y-3">
+<div>
+<div class="flex justify-between text-[11px] font-bold mb-1">
+<span>PRIMA LEGAL</span>
+<span>85%</span>
+</div>
+<div class="h-1.5 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-[11px] font-bold mb-1">
+<span>VACACIONES</span>
+<span>12 Días</span>
+</div>
+<div class="h-1.5 w-full bg-gray-100 dark:bg-gray-700 rounded-full overflow-hidden">
+<div class="h-full bg-exito-red" style="width: 60%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3: Contrato Activo -->
+<div class="bg-white dark:bg-[#002D62] p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-48">
+<div class="mb-4">
+<span class="material-symbols-outlined text-primary bg-[#001B3D] p-2 rounded-lg">history_edu</span>
+</div>
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Contrato Activo</h3>
+<p class="text-lg font-bold mt-2 leading-tight">Término Indefinido</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Antigüedad: 3 años 4 meses</p>
+<div class="mt-auto flex items-center gap-2 text-xs font-semibold text-primary bg-[#001B3D] w-fit px-2 py-1 rounded">
+<span class="material-symbols-outlined text-xs">verified</span> Activo
+                        </div>
+</div>
+<!-- Card 4: Seguridad Social -->
+<div class="bg-white dark:bg-[#002D62] p-5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col h-48">
+<div class="mb-4">
+<span class="material-symbols-outlined text-primary bg-[#001B3D] p-2 rounded-lg">shield_with_heart</span>
+</div>
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider">Seguridad Social</h3>
+<div class="flex items-center gap-3 mt-4">
+<div class="h-12 w-12 rounded-full border-4 border-primary border-r-transparent flex items-center justify-center">
+<span class="material-symbols-outlined text-green-500">check_circle</span>
+</div>
+<div>
+<p class="text-lg font-bold">Estado: Al día</p>
+<p class="text-xs text-gray-500">EPS: Sura / ARL: Positiva</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Section: Queries and Detail -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+<!-- Recent AI Interactions -->
+<div class="lg:col-span-2 space-y-4">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold tracking-tight">Consultas Recientes a la IA</h3>
+<button class="text-sm font-bold text-exito-red hover:underline">Ver todo el historial</button>
+</div>
+<div class="bg-white dark:bg-[#002D62] rounded-xl border border-gray-100 dark:border-gray-800 overflow-hidden shadow-sm">
+<table class="w-full text-left">
+<thead class="bg-gray-50 dark:bg-white/10 text-[11px] font-black uppercase text-gray-400 tracking-wider">
+<tr>
+<th class="px-6 py-4">TEMA DE CONSULTA</th>
+<th class="px-6 py-4">FECHA</th>
+<th class="px-6 py-4 text-right">ESTADO</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-gray-100 dark:divide-gray-800">
+<tr class="hover:bg-gray-50 dark:hover:bg-white/10 transition-colors">
+<td class="px-6 py-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">chat_bubble</span>
+<div>
+<p class="text-sm font-bold">Descarga de desprendible Mayo</p>
+<p class="text-xs text-gray-500 italic">"Necesito mi último comprobante de pago..."</p>
+</div>
+</td>
+<td class="px-6 py-4 text-xs font-medium text-gray-500">Hoy, 10:24 AM</td>
+<td class="px-6 py-4 text-right">
+<span class="px-2 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 rounded text-[10px] font-black uppercase">Resuelto</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 dark:hover:bg-white/10 transition-colors">
+<td class="px-6 py-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">chat_bubble</span>
+<div>
+<p class="text-sm font-bold">Certificación Laboral</p>
+<p class="text-xs text-gray-500 italic">"Generar carta laboral con sueldo..."</p>
+</div>
+</td>
+<td class="px-6 py-4 text-xs font-medium text-gray-500">Ayer, 04:15 PM</td>
+<td class="px-6 py-4 text-right">
+<span class="px-2 py-1 bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400 rounded text-[10px] font-black uppercase">Resuelto</span>
+</td>
+</tr>
+<tr class="hover:bg-gray-50 dark:hover:bg-white/10 transition-colors">
+<td class="px-6 py-4 flex items-center gap-3">
+<span class="material-symbols-outlined text-gray-400">chat_bubble</span>
+<div>
+<p class="text-sm font-bold">Saldo de Cesantías</p>
+<p class="text-xs text-gray-500 italic">"¿Cuánto tengo ahorrado en Porvenir?"</p>
+</div>
+</td>
+<td class="px-6 py-4 text-xs font-medium text-gray-500">20 May, 09:00 AM</td>
+<td class="px-6 py-4 text-right">
+<span class="px-2 py-1 bg-blue-100 text-blue-700 dark:bg-blue-900/30 dark:text-blue-400 rounded text-[10px] font-black uppercase">Leído</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Side Notice -->
+<div class="space-y-4">
+<h3 class="text-xl font-bold tracking-tight">Beneficios Corporativos</h3>
+<div class="bg-exito-red text-white p-6 rounded-xl relative overflow-hidden group shadow-lg">
+<div class="absolute -right-4 -bottom-4 opacity-20 transform rotate-12 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-8xl">local_offer</span>
+</div>
+<h4 class="text-lg font-black mb-2">Descuentos Empleado</h4>
+<p class="text-sm text-red-100 mb-4 opacity-90 leading-snug">Aprovecha el 15% adicional en marcas propias del Grupo Éxito este fin de semana.</p>
+<button class="bg-white text-exito-red px-4 py-2 rounded-lg text-xs font-black uppercase hover:bg-gray-100 transition-colors">Ver Cupones</button>
+</div>
+<div class="bg-primary text-black p-6 rounded-xl border border-yellow-400 shadow-sm">
+<h4 class="text-lg font-black mb-1 flex items-center gap-2">
+<span class="material-symbols-outlined">lightbulb</span> Tip IA
+                            </h4>
+<p class="text-sm font-medium opacity-80">Puedes pedirme: "IA, muéstrame el gráfico de mi ahorro de cesantías del último año".</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating AI Chat Widget -->
+<div class="fixed bottom-8 right-8 flex flex-col items-end gap-4 z-50">
+<div class="bg-white dark:bg-[#002D62] shadow-2xl rounded-2xl border border-gray-200 dark:border-gray-800 w-80 overflow-hidden transform transition-all hover:scale-[1.02]">
+<div class="bg-primary p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="h-8 w-8 rounded-full bg-[#001B3D] flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-lg">smart_toy</span>
+</div>
+<div>
+<p class="text-sm font-black leading-none">Asistente Éxito</p>
+<p class="text-[10px] font-bold opacity-70">En línea ahora</p>
+</div>
+</div>
+<button class="text-black hover:bg-[#001B3D]/10 rounded-full p-1 transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<div class="p-4 h-48 flex flex-col justify-end gap-4">
+<div class="bg-gray-100 dark:bg-white/10 p-3 rounded-lg rounded-bl-none max-w-[85%] self-start">
+<p class="text-xs font-medium">¡Hola Juan! 👋 ¿En qué puedo ayudarte hoy con tu nómina o beneficios?</p>
+</div>
+</div>
+<div class="p-3 border-t border-gray-100 dark:border-gray-800 bg-gray-50 dark:bg-white/10">
+<div class="flex items-center bg-white dark:bg-background-dark border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 gap-2">
+<input class="flex-1 text-sm bg-transparent border-none focus:ring-0 p-0 placeholder-gray-400 dark:placeholder-gray-500" placeholder="Escribe tu duda aquí..." type="text"/>
+<button class="text-exito-red">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</body></html>
